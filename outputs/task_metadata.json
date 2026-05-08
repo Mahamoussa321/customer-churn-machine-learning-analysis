@@ -1,0 +1,20 @@
+{
+  "temporal_churn": {
+    "n_rows": 11378,
+    "n_customers": 3174,
+    "positive": 7758,
+    "prevalence": 0.6818421515204781,
+    "obs_days": 365,
+    "horizon_days": 270,
+    "cutoff_start": "2022-12-31",
+    "cutoff_end": "2025-06-30",
+    "n_cutoffs": 11
+  },
+  "session_dropoff": {
+    "n_rows": 18000,
+    "n_users": 6806,
+    "positive": 13797,
+    "prevalence": 0.7665,
+    "early_k_events": 3
+  }
+}

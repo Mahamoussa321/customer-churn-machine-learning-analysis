@@ -1,0 +1,16 @@
+figure,path
+workflow,/mnt/data/customer_churn_final_submission/outputs/figures/figure_01_final_workflow.png
+temporal_label,/mnt/data/customer_churn_final_submission/outputs/figures/figure_02_temporal_label_design.png
+prevalence,/mnt/data/customer_churn_final_submission/outputs/figures/figure_03_prevalence_final.png
+churn_roc,/mnt/data/customer_churn_final_submission/outputs/figures/figure_04_temporal_churn_roc.png
+churn_pr,/mnt/data/customer_churn_final_submission/outputs/figures/figure_04_temporal_churn_pr.png
+session_roc,/mnt/data/customer_churn_final_submission/outputs/figures/figure_06_session_dropoff_roc.png
+session_pr,/mnt/data/customer_churn_final_submission/outputs/figures/figure_06_session_dropoff_pr.png
+repeated,/mnt/data/customer_churn_final_submission/outputs/figures/figure_06_repeated_validation.png
+confusion,/mnt/data/customer_churn_final_submission/outputs/figures/figure_07_confusion_matrices.png
+calibration,/mnt/data/customer_churn_final_submission/outputs/figures/figure_08_calibration.png
+churn_imp,/mnt/data/customer_churn_final_submission/outputs/figures/figure_11_temporal_churn_permutation_importance.png
+session_imp,/mnt/data/customer_churn_final_submission/outputs/figures/figure_12_session_dropoff_permutation_importance.png
+profit_curves,/mnt/data/customer_churn_final_submission/outputs/figures/figure_11_profit_curves.png
+churn_heat,/mnt/data/customer_churn_final_submission/outputs/figures/figure_14_temporal_churn_profit_heatmap.png
+session_heat,/mnt/data/customer_churn_final_submission/outputs/figures/figure_15_session_dropoff_profit_heatmap.png

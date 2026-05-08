@@ -1,0 +1,9 @@
+Reference update note
+
+This package includes an updated manuscript file:
+  customer_churn_submission_final_more_references.docx
+
+Changes made in the reference-enhanced version:
+- Added additional marketing, customer-equity, churn-prediction, model-evaluation, calibration, and interpretability references.
+- Integrated the new citations throughout the Introduction, Related Work, Methods, Results interpretation, Discussion, Limitations, Conclusion, and Data Availability sections.
+- Did not change the numeric results, figures, or analysis outputs.
